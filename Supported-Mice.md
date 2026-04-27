@@ -12,6 +12,7 @@
 |            | ELITE              | \*Supported #347                                                    | 1b5a        |          | v0.4.0     | 3fce42ef |
 | M75        | Air                | [Requested #1112](https://github.com/ckb-next/ckb-next/issues/1112) | 1bdc        | ✓        |            |          |
 |            | WIRELESS           | [Requested #1125](https://github.com/ckb-next/ckb-next/issues/1125) | 1bf1        |          |            |          |
+|            | Lightweight        | [Requested #1239](https://github.com/ckb-next/ckb-next/issues/1239) | 1bf0        |          |            |          |
 | M95        | VENGEANCE          | Supported                                                           | 1b06        |          | v0.4.0     | fe3a27bd |
 | Sabre      | RGB LASER          | Supported                                                           | 1b19        |          | v0.3.0-pre | 29f68dde |
 |            | RGB OPTICAL        | Supported                                                           | 1b14        |          | v0.3.0-pre | 29f68dde |
