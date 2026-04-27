@@ -7,7 +7,7 @@
 |            | PRO                | Supported                                                           | 1b2e        |          | v0.3.0-pre | 29f68dde |
 |            | ULTRA              | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912)   | 1b9e        |          |            |          |
 |            | ULTRA Wireless     | [Requested #950](https://github.com/ckb-next/ckb-next/issues/950)   | 1bb5        |          |            |          |
-|            | ULTRA Wireless     | [Requested #1126](https://github.com/ckb-next/ckb-next/issues/1126) |             | ✓        |            |          |
+|            | ULTRA Wireless     | [Requested #1126](https://github.com/ckb-next/ckb-next/issues/1126) | Slipstream  | ✓        |            |          |
 |            | ELITE              | \*Supported #347                                                    | 1b5a        |          | v0.4.0     | 3fce42ef |
 | M75        | Air                | [Requested #1112](https://github.com/ckb-next/ckb-next/issues/1112) | 1bdc        | ✓        |            |          |
 |            | WIRELESS           | [Requested #1125](https://github.com/ckb-next/ckb-next/issues/1125) | 1bf1        |          |            |          |
@@ -23,7 +23,7 @@
 |            | ELITE Wireless SE  | [Requested #1192](https://github.com/ckb-next/ckb-next/issues/1192) | 2b22 & 2b00 |          |            |          |
 |            | PRO                | \*Supported                                                         | 1b3e        |          | v0.3.0-pre | 29f68dde |
 |            | RGB ELITE          | \*Supported #1094                                                   | 1be3        |          |            | 20a3df9a |
-|            | Elite Wireless     | [Requested #1210](https://github.com/ckb-next/ckb-next/issues/1210) |             | ✓        |            |          |
+|            | Elite Wireless     | [Requested #1210](https://github.com/ckb-next/ckb-next/issues/1210) | Slipstream  | ✓        |            |          |
 | HARPOON    | RGB                | Supported                                                           | 1b3c        |          | v0.3.0-pre | 29f68dde |
 |            | PRO                | Supported                                                           | 1b75        |          | v0.4.2     | 0154d368 |
 |            | Wireless           | \*Experimental                                                      | 1b5e & 1b65 |          | v0.5.0     | 899a0511 |
