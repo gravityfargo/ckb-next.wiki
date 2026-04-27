@@ -72,3 +72,4 @@
 
 \* = hardware playback not supported. Settings will be saved to software only.
 Devices with two IDs indicate a wired and wireless ID, in that order.
+A row with a **commit** but no **version** is only in `master` — install from source (e.g. AUR `ckb-next-git`) to use it. Distribution release packages won't have it until the next tagged release.
