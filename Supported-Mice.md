@@ -3,6 +3,7 @@
 | Family     | Model              | Status                                                              | Device ID   | Wireless | Version    | Commit   |
 | ---------- | ------------------ | ------------------------------------------------------------------- | ----------- | -------- | ---------- | -------- |
 | M55        | PRO                | \*Supported                                                         | 1b70        |          | v0.5.0     | f96279dc |
+|            | WIRELESS           | [Requested #1238](https://github.com/ckb-next/ckb-next/issues/1238) | Slipstream  | ✓        |            |          |
 | M65        | RGB                | Supported                                                           | 1b12        |          | v0.3.0-pre | 29f68dde |
 |            | PRO                | Supported                                                           | 1b2e        |          | v0.3.0-pre | 29f68dde |
 |            | ULTRA              | [Requested #912](https://github.com/ckb-next/ckb-next/issues/912)   | 1b9e        |          |            |          |
